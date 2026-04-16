@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets / local config
+.env
+*.pem
+
+# Database (runtime state, not source)
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
